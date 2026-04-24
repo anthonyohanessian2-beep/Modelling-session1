@@ -1,8 +1,14 @@
-# Modelling Session1 
-
-## Class Examples
-
+# Modelling Session 1
+## Class Example
 ### Simple Point Class
+- intialize the point
+- add __str__ method to print the point
+- add __repr__ and __lt__
+- sorted a list of points
 
-- Intitalize the point
-- Add ___ str ___ method to print the point 
+## Simple Color Point Class
+- showcase inheritance
+- explain how to import
+- added __name__ == "__main__" to guard against import runs
+- sorted list of color points
+- added type checkss for x and y 
